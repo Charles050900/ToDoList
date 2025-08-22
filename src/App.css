@@ -38,7 +38,7 @@ input {
     cursor: pointer;
     border-top-right-radius: 5px;
     border-bottom-right-radius: 5px;
-    background-color: #77b9f3;
+    background-color: #ff4d00;
 
     &:active {
         background-color: #163172;
@@ -89,7 +89,7 @@ h1 {
     color: white;
 }
 
-.list:nth-child(2n+1) {
+.list:nth-child(2n + 1) {
     background-color: #77b9f3;
 }
 
